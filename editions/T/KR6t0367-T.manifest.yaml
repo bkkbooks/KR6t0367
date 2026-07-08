@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0367/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0367/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0367_001-T.yaml, hash: 'sha256:5dc910d8b1ab254bdf722811135928504f14b757edacc3193b1092de0cf8785c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0367_001-T.markers.yaml, hash: 'sha256:47234fa3d927237b09fbcc5893efad92b42a256250f2c5f978891742dd12539d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2081
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0367_T_001-0694a03.h.1
+    span:
+    - body
+    - 0
+    - 2081
+  label: 一念多念文意
+  type: section
+  level: 2
+metadata:
+  title: 一念多念文意
+  identifiers:
+    krp: KR6t0367
+    canon: T
+    vol: '83'
+    'no': '2657'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0367.xml
+  edition:
+    short: T
+hash: sha256:1580a21c20a83cd6e6b4becf4bc27093707d6bcf25a7bfe286e83493ef97f966
